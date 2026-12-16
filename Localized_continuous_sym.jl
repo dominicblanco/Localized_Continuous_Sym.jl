@@ -1,5 +1,5 @@
 #Computer assisted proof of a solution for the 2D Swift Hohenberg equation 
-# The following code computes the solution and rigorously proves the results given in section 5 of
+# The following code computes the solution and rigorously proves the results given in section 6 of
 # "Proving the existence of localized solutions with continuous symmetries in the planar Swift–Hohenberg PDE"  D. Blanco 
 
 #####################################################################################################################################################################
