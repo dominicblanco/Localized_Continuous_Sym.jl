@@ -90,10 +90,10 @@ If you wish to use this code in your publication, research, teaching, or other a
   url    = {https://github.com/dominicblanco/Localized_Continuous_Sym.jl},
   note = {\url{ https://github.com/dominicblanco/Localized_Continuous_Sym.jl}},
   year   = {2026},
-  doi = {10.5281/zenodo.TBD}
+  doi = {10.5281/zenodo.25294550}
 }
 ```
-DOI : [10.5281/zenodo.TBD](https://doi.org/10.5281/zenodo.TBD) 
+DOI : [10.5281/zenodo.TBD](https://doi.org/10.5281/zenodo.25294550) 
 
 
 # Contact
