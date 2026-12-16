@@ -93,7 +93,7 @@ If you wish to use this code in your publication, research, teaching, or other a
   doi = {10.5281/zenodo.25294550}
 }
 ```
-DOI : [10.5281/zenodo.TBD](https://doi.org/10.5281/zenodo.25294550) 
+DOI : [10.5281/zenodo.25294550](https://doi.org/10.5281/zenodo.25294550) 
 
 
 # Contact
